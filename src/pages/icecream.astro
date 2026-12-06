@@ -27,7 +27,15 @@ const recipes = await getCollection('recipes');
         >
           <div class="recipe-img-wrap">
             {recipe.data.image ? (
-              <img src={recipe.data.image} alt={recipe.data.name} loading="lazy" />
+              <img
+                src={recipe.data.image}
+                alt={recipe.data.name}
+                loading="lazy"
+                style={[
+                  recipe.data.imagePosition ? `object-position:${recipe.data.imagePosition}` : '',
+                  recipe.data.imageZoom ? `transform:scale(${recipe.data.imageZoom});transform-origin:${recipe.data.imagePosition ?? 'center'}` : '',
+                ].filter(Boolean).join(';')}
+              />
             ) : (
               <span class="recipe-img-emoji">{recipe.data.emoji}</span>
             )}
