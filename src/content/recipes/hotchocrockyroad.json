@@ -7,6 +7,7 @@
   "serves": "Makes 2 pints",
   "tags": ["Holiday flavor"],
   "image": "/assets/ice cream/hot chocolate rocky road.JPG",
+  "imageZoom": 1.3,
   "sections": [
     {
       "title": "Hot Chocolate Ice Cream Base",
