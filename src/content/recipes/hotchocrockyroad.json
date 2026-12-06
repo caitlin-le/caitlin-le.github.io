@@ -1,0 +1,41 @@
+{
+  "id": "hotchocrockyroad",
+  "emoji": "☕🥜",
+  "name": "Hot Chocolate Rocky Road",
+  "desc": "A holiday twist on rocky road.",
+  "time": "0.5 hr active · overnight chilling",
+  "serves": "Makes 2 pints",
+  "tags": ["Holiday flavor"],
+  "image": "/assets/ice cream/hot chocolate rocky road.jpg",
+  "sections": [
+    {
+      "title": "Hot Chocolate Ice Cream Base",
+      "ingredients": ["2 cups heavy cream", "1 cup whole milk", "60 g sugar", "pinch of salt", "85 g hot cocoa mix", "1/4 tsp cinnamon", "6 egg yolks", "57 g dark chocolate chips"],
+      "steps": [
+        "Simmer and mix the cream, milk, sugar, salt, hot cocoa mix, and cinnamon in a saucepan until the hot cocoa mix is dissolved and the mixture is hot (but not boiling). I aim for around 150°F.",
+        "In a separate bowl, whisk the egg yolks. Slowly pour some of the hot cream mixture into the yolks while whisking to temper them.",
+        "Pour the tempered yolks back into the saucepan with the rest of the cream mixture. Cook over medium heat, stirring constantly, until the custard thickens enough to coat the back of the spoon (about 170°F).",
+        "Remove from heat and strain through a fine-mesh sieve.",
+        "Chill in the refrigerator for at least 4 hours."
+      ]
+    },
+    {
+      "title": "Marshmallow Mixin",
+      "ingredients": ["2 handfuls of mini peppermint marshmallows"],
+      "steps": [
+        "Spread the marshmallows out on a baking sheet in a single layer. Toast them under the broiler for 1-2 minutes, watching closely to prevent burning.",
+        "Cool the marshmallows. I placed the tray into my freezer to speed this up.",
+        "Once cooled, break apart any large clusters into smaller pieces."
+      ]
+    },
+    {
+      "title": "Assembly",
+      "ingredients": ["Hot chocolate ice cream base", "Toasted marshmallows", "2 handfuls of slivered roasted unsalted almonds"],
+      "steps": [
+        "Churn the hot chocolate ice cream base in an ice cream maker until it reaches a soft-serve consistency.",
+        "Layer the ice cream, marshmallows, and almonds in a container. Repeat until all components are used up.",
+        "Freeze the assembled ice cream overnight."
+      ]
+    }
+  ]
+}
